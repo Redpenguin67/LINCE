@@ -1,0 +1,57 @@
+{
+  "id": "lince",
+  "nome": "LINCE",
+  "versione": "3.1.11",
+  "tag": "v3.1.11",
+  "pacchetto": "rp-lince",
+  "comando": "rp-lince",
+  "sottotitolo": "",
+  "a_cosa_serve": "**Localizza Insidie Nascoste in Contenuti Elettronici** — analisi di mail, messaggi, file, immagini, cartelle, link e domini.",
+  "punti": [
+    "🎯 **Campo unico «Bersaglio»:** si scrive, si incolla o si trascina: il tipo si riconosce da solo. Stesso flusso e stessi rapporti per tutto.",
+    "📎 **File e allegati:** tipo reale dal contenuto, estensioni false o doppie, macro, DDE, modelli remoti, JavaScript nei PDF, script, LNK, ISO, pagine di phishing, archivi (solo elencati) e metadati.",
+    "🧪 **VirusTotal senza regalare i dati:** prima l'impronta. Un file singolo sconosciuto parte solo se confermi; da cartelle e allegati mai. Limite comune, archivio locale, ripresa dopo l'interruzione.",
+    "🖼️ **Steganografia e QR:** dati accodati, file poliglotti, blocchi PNG, bit meno significativi, statistiche; codici QR in immagini e PDF, con la destinazione controllata senza aprirla.",
+    "🔗 **Link e domini:** caratteri che imitano un altro dominio, @ ingannevole, IP, link accorciati, marchi imitati, età del dominio, URLhaus e VirusTotal. Il sito non viene mai contattato.",
+    "✉️ **Messaggi .eml e indirizzi:** SPF/DKIM/DMARC, spoofing, percorso sul planisfero, link, contenuti nascosti, PEC e mail inoltrate come allegato; per l'indirizzo: SMTP, età del dominio, blacklist, Shodan, data breach con date, dati esposti e password.",
+    "🔒 **Dati personali protetti:** i destinatari dei messaggi sono mascherati nel log e nei rapporti («m•••o@azienda.it»); all'AI arrivano i risultati con indirizzi, nomi e IP pseudonimizzati.",
+    "🧠 **Verdetto dai controlli, AI come commento:** Gemini → Groq, se c'è una chiave. L'AI non può abbassare il verdetto: se non è d'accordo, il rapporto lo dice.",
+    "📄 **Quattro rapporti e Red Penguin OSINT Suite:** PDF per chi decide, HTML tecnico, TXT e JSON, anche dopo uno Stop. Chiavi una volta sola in IGLOO, tema comune."
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\nDebian 13 e derivate (LMDE 7, Ubuntu 24.04, Kali) oppure Windows 10/11; Python 3.9+. Nessuna chiave obbligatoria:\ni servizi che la chiedono vengono saltati. Le chiavi facoltative (VirusTotal, Shodan, Gemini, Groq…) si inseriscono\nin **IGLOO**.",
+    "## Esito\n\n| Esito | Quando |\n|---|---|\n| 🔴 **Pericoloso / Sospetto** | rischio da 5/10 in su |\n| 🟡 **Da verificare** | rischio da 2/10 a 4/10 |\n| 🟢 **Nessuna anomalia rilevata** | con questi controlli: non vuol dire «sicuro» |",
+    "## Installazione\n\n```bash\nsudo apt install ./rp-lince_<versione>_all.deb\nrp-lince                  # oppure la voce «LINCE» nel menu\n```\n\nIl pacchetto è autosufficiente: installa le dipendenze, crea la voce di menu e le cartelle. Per Windows c'è il\nsetup `LINCE-<versione>-setup.exe`.",
+    "## Uso lecito\n\nContenuti propri, del cliente che ha chiesto l'analisi o messaggi ricevuti dalle caselle che si gestiscono: il\nrapporto può contenere dati personali e si condivide solo con chi ne ha titolo.\n\n---\nRed-Penguin · Antonio Mazzeo · IamRedPenguin@proton.me · licenza MIT (grafica riservata)"
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin OSINT Suite",
+  "file": [
+    {
+      "nome": "rp-lince_3.1.11_all.deb",
+      "sha256": "a0a4f44cf5b715f00fe2f5aac06c208adc320daa6ec7fd9c2b44212357113d11"
+    },
+    {
+      "nome": "LINCE-3.1.11-setup.exe",
+      "sha256": "4646b7042b33bcd7f55b8b0d5f2b076dd034776dd63472a753e0ae8936f19b73",
+      "windows": true
+    }
+  ],
+  "pdf": [
+    "LINCE_v3.1.11_Scheda.pdf",
+    "LINCE_v3.1.11_Manuale_Operativo.pdf",
+    "LINCE_Credits.pdf"
+  ],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/LINCE",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-03",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/LINCE/releases/download/v3.1.11/rp-lince_3.1.11_all.deb",
+  "setup": "https://github.com/Redpenguin67/LINCE/releases/download/v3.1.11/LINCE-3.1.11-setup.exe"
+}
